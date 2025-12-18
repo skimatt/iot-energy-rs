@@ -1,0 +1,236 @@
+/* RESET DASAR */
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+/* BODY */
+body.dark{
+  background:#0b0f1a;
+  color:white;
+  font-family:Arial, sans-serif;
+}
+
+/* TOP BAR */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  background:#0c1222;
+  border-bottom:1px solid #0ff2;
+}
+
+.title{
+  font-size:16px;
+  font-weight:bold;
+}
+
+.logout-btn{
+  color:#ff4d6d;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* CONTAINER */
+.container{
+  padding:20px;
+}
+
+/* GRID CARD */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.card{
+  background:#11182a;
+  padding:20px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 0 15px #0ff2;
+}
+
+/* CHART */
+.chart-box{
+  background:#11182a;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 0 15px #0ff2;
+}
+
+/* ========================= */
+/* FUTURISTIC LOGIN PAGE */
+/* ========================= */
+
+.login-page{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+    radial-gradient(circle at top, #00ffff33, transparent 40%),
+    radial-gradient(circle at bottom, #0077ff33, transparent 40%),
+    #050812;
+  overflow:hidden;
+  font-family:'Segoe UI',sans-serif;
+}
+
+.login-wrapper{
+  position:relative;
+}
+
+/* GLOW ANIMASI */
+.login-glow{
+  position:absolute;
+  width:320px;
+  height:320px;
+  background:linear-gradient(135deg,hsl(180, 100%, 100%),#0077ff);
+  filter:blur(120px);
+  animation:floatGlow 6s infinite alternate;
+}
+
+@keyframes floatGlow{
+  from{transform:translateY(-20px);}
+  to{transform:translateY(20px);}
+}
+
+/* CARD GLASS */
+.login-card{
+  position:relative;
+  width:330px;
+  padding:40px 35px;
+  background:rgba(255, 255, 255, 0.85); ///////ad
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+  box-shadow:
+    0 0 40px #00ffff33,
+    inset 0 0 20px #00ffff11;
+  text-align:center;
+  z-index:2;
+}
+
+/* TITLE */
+.login-card h1{
+  margin-bottom:5px;
+  letter-spacing:2px;
+}
+
+.login-card p{
+  font-size:13px;
+  opacity:0.7;
+  margin-bottom:25px;
+}
+
+/* INPUT */
+.login-card input{
+  width:100%;
+  padding:13px;
+  margin-bottom:15px;
+  background:#ffffff;
+  border:1px solid #00ffff44;
+  border-radius:10px;
+  color:rgb(0, 0, 0);
+  outline:none;
+  transition:0.3s;
+}
+
+.login-card input:focus{
+  border-color:#ffffff;
+  box-shadow:0 0 15px #acf0f0;
+}
+
+/* BUTTON */
+.login-card button{
+  width:100%;
+  padding:13px;
+  margin-top:10px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#00ffff,#0077ff);
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.login-card button:hover{
+  transform:translateY(-2px) scale(1.03);
+  box-shadow:0 0 25px hwb(180 24% 73%);
+}
+
+/* ========================= */
+/* DASHBOARD EFFECTS */
+/* ========================= */    
+ 
+/* CARD HOVER */
+.card{
+  transition:0.35s ease;
+}
+
+.card:hover{
+  transform:translateY(-6px) scale(1.05);
+  box-shadow:
+    0 0 30px #00ffff66,
+    inset 0 0 10px #00ffff22;
+}
+
+/* CHART HOVER */
+.chart-box{
+  transition:0.35s ease;
+}
+
+.chart-box:hover{
+  transform:scale(1.02);
+  box-shadow:
+    0 0 35px #00ffff66,
+    inset 0 0 15px #00ffff22;
+}
+
+/* SMOOTH TEXT */
+.card,
+.chart-box{
+  backdrop-filter:blur(2px);
+}
+
+/* ========================= */
+/* MICRO ANIMATION (SAFE) */
+/* ========================= */
+
+.card.pulse{
+  animation:pulseGlow 0.6s ease;
+}
+
+@keyframes pulseGlow{
+  0%{
+    box-shadow:0 0 15px #0ff2;
+  }
+  50%{
+    box-shadow:0 0 35px #00ffff;
+  }
+  100%{
+    box-shadow:0 0 15px #0ff2;
+  }
+}
+
+.error-msg{
+  background:#ff004c22;
+  border:1px solid #ff004c;
+  color:#ff6b8a;
+  padding:10px;
+  border-radius:10px;
+  margin-bottom:15px;
+  font-size:13px;
+  animation:shake 0.4s;
+}
+
+@keyframes shake{
+  0%{transform:translateX(0)}
+  25%{transform:translateX(-5px)}
+  50%{transform:translateX(5px)}
+  75%{transform:translateX(-5px)}
+  100%{transform:translateX(0)}
+}
